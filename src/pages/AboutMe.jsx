@@ -4,6 +4,7 @@ import githubIcon from '../assets/githubicon.png';
 import linkedinIcon from '../assets/linkedinicon.png';
 import emailIcon from '../assets/emailicon.png';
 import { Link } from 'react-router-dom';
+import Experience from '../components/Experience.jsx';
 
 function AboutMe() {
   return (
@@ -37,6 +38,7 @@ Outside of software development you can find me at the gym, on the beach, explor
             </div>
         </div>
     </div>
+    <Experience />
     </div>
   )
 }
