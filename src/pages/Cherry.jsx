@@ -1,4 +1,3 @@
-import liveIcon from '../assets/liveicon.png';
 import youtubeIcon from '../assets/youtubeicon.png';
 import githubIcon from '../assets/githubicon.png';
 import cherryIcon from '../assets/cherryicon.png';
@@ -18,14 +17,11 @@ function Cherry() {
     <div className="p-4 sm:p-8 mt-4 w-full flex items-start justify-center">
       <div className="w-full flex flex-col items-center justify-center">
         <div className="flex flex-row flex-wrap items-center justify-center gap-4">
-            <a href="https://cherry.joshroundy.dev" target="_blank" rel="noopener noreferrer" className="flex flex-row text-6xl pt-2 font-bold text-red-600 font-jomhuria">
+            <div className="flex flex-row text-6xl pt-2 font-bold text-red-600 font-jomhuria">
                 CHERRY 
                 <img src={cherryIcon} alt="Link" className="w-10 h-10" />
-            </a>
+            </div>
             <div className='flex flex-row items-center justify-center gap-6 '>
-                <a href="https://cherry.joshroundy.dev" target="_blank" rel="noopener noreferrer" className="text-blue-500 mr-1 text-sm underline underline-offset-3">
-                <img src={liveIcon} alt="Link" className="w-8 h-8 transition-transform duration-300 hover:scale-110" />
-                </a>
                 <a href="https://www.youtube.com/watch?v=fkjwlnVtwew" target="_blank" rel="noopener noreferrer" className="text-blue-500 mr-1 text-sm underline underline-offset-3">
                 <img src={youtubeIcon} alt="Link" className="w-10 h-10 transition-transform duration-300 hover:scale-110" />
                 </a>
@@ -64,7 +60,7 @@ function Cherry() {
                         Project Overview
                     </h3>
                     <p className="text-slate-600 text-lg leading-relaxed mt-4 mb-8">
-                    <a href='https://cherry.joshroundy.dev/' target="_blank" className="text-blue-600 underline decoration-blue-200 underline-offset-4 hover:decoration-blue-600 transition-colors">CHERRY</a> is a modern, AI-powered meal-tracking web app that utilizes the <a href='https://openai.com/api/' target="_blank" className="text-blue-600 underline decoration-blue-200 underline-offset-4 hover:decoration-blue-600 transition-colors">OpenAI API</a> to retrieve
+                    CHERRY is a modern, AI-powered meal-tracking web app that utilizes the <a href='https://openai.com/api/' target="_blank" className="text-blue-600 underline decoration-blue-200 underline-offset-4 hover:decoration-blue-600 transition-colors">OpenAI API</a> to retrieve
                     nutritional information from plain english
                     food descriptions.
                     </p>

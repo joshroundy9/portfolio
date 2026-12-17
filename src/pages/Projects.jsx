@@ -1,7 +1,6 @@
 import cherryMobileExample from '../assets/cherrymobileexample.png';
 import cherryExample from '../assets/cherryexample.png';
 import interpreterExample from '../assets/interpreterexample.png';
-import liveIcon from '../assets/liveicon.png';
 import youtubeIcon from '../assets/youtubeicon.png';
 import githubIcon from '../assets/githubicon.png';
 import cherryIcon from '../assets/cherryicon.png';
@@ -34,7 +33,6 @@ const projects = [
     description: 'A full-stack AI-powered meal tracking web app with analytics.',
     tags: ['REST API', 'React.js', 'Spring Boot', 'SQL', 'AWS'],
     links: [
-      { href: 'https://cherry.joshroundy.dev', icon: liveIcon, label: 'Live site', size: 'w-8 h-8' },
       { href: 'https://www.youtube.com/watch?v=IligeviHT-M', icon: youtubeIcon, label: 'Demo video' },
       { href: 'https://github.com/joshroundy9/Cherry', icon: githubIcon, label: 'GitHub' },
     ],

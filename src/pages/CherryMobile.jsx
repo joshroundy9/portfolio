@@ -41,7 +41,7 @@ function CherryMobile() {
                         Introduction
                     </h3>
                     <p className="text-slate-600 text-lg leading-relaxed mt-4 mb-8">
-                    After building <a href="https://cherry.joshroundy.dev" className="text-blue-600 underline decoration-blue-200 underline-offset-4 hover:decoration-blue-600 transition-colors">CHERRY</a>, I had a choice to make for my next project.
+                    After building <Link to="/projects/cherry" className="text-blue-600 underline decoration-blue-200 underline-offset-4 hover:decoration-blue-600 transition-colors">CHERRY</Link>, I had a choice to make for my next project.
                     I could either expand a previous project in some way, or I could build something new.
                     After some consideration I decided to build a mobile version of CHERRY because I felt it would
                     show my growth as a developer and prove my ability to develop and finish complex
