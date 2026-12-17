@@ -41,6 +41,7 @@ const jobs = [
     dates: 'Aug 2024 – Jan 2025',
     image: nysIts,
     imageAlt: 'NYS Information Technology Services logo',
+    native: true,
     tags: ['C#', '.NET Core', 'Azure'],
     bullets: [
       "Built and launched a web app that automatically fixes setup issues in Child Protective Services case records, so caseworkers wait far less for problems to be resolved.",
@@ -53,6 +54,7 @@ const jobs = [
     dates: 'May 2024 – Aug 2024',
     image: usaaLogo,
     imageAlt: 'USAA logo',
+    native: true,
     tags: ['Spring Boot', 'Snowflake'],
     bullets: [
       "Built a shared tool that lets engineering teams automate repetitive data tasks and recover from common database errors, later adopted by several teams.",
@@ -74,16 +76,16 @@ const jobs = [
 function JobImage({ job }) {
   if (job.retail) {
     return (
-      <div className="relative w-20 h-20 sm:w-32 sm:h-32 shrink-0">
+      <div className="relative w-48 sm:w-56 aspect-[4/3] shrink-0 rounded-2xl bg-slate-50 shadow-sm ring-1 ring-slate-200 overflow-hidden">
         <img
           src={target}
           alt="Target logo"
-          className="absolute bottom-0 right-0 w-[68%] h-[68%] object-cover rounded-xl shadow-md ring-1 ring-slate-200 rotate-[10deg]"
+          className="absolute bottom-[10%] right-[16%] h-[52%] aspect-square object-cover rounded-xl shadow-md ring-1 ring-slate-200 rotate-[10deg]"
         />
         <img
           src={samsClub}
           alt="Sam's Club logo"
-          className="absolute top-0 left-0 w-[68%] h-[68%] object-cover rounded-xl shadow-lg ring-2 ring-white z-10"
+          className="absolute top-[10%] left-[16%] h-[58%] aspect-square object-cover rounded-xl shadow-lg ring-2 ring-white z-10"
         />
       </div>
     );
