@@ -21,7 +21,7 @@ I have over 10 years of development experience which began when I started develo
 Outside of software development you can find me at the gym, on the beach, exploring hiking trails, or hitting the slopes ⛷️.
                 </p>
                 <p className="text-slate-600 text-lg leading-relaxed mt-2">
-                    Feel free to <Link to="/projects" className="text-blue-600 underline decoration-blue-200 underline-offset-4 hover:decoration-blue-600 transition-colors">browse my projects</Link>, connect with me on LinkedIn, or check out my <a href="/Resume.pdf" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline decoration-blue-200 underline-offset-4 hover:decoration-blue-600 transition-colors">Resume</a>!
+                    Feel free to <Link to="/projects" className="text-blue-600 underline decoration-blue-200 underline-offset-4 hover:decoration-blue-600 transition-colors">browse my projects</Link> or connect with me on LinkedIn!
                 </p>
                 <div className="w-full flex flex-row items-center sm:justify-start justify-center pt-2 space-x-4 mt-2">
                     <a href="https://github.com/joshroundy9" target="_blank" rel="noopener noreferrer" className="github-link hover:scale-110 transition-transform duration-200">
